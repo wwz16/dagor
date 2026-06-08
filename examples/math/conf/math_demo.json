@@ -1,22 +1,16 @@
 {
     "name": "math_demo",
     "vertices": {
-        "const10": {
-            "op": "ConstOp",
-            "params": {
-                "in": 10
-            },
+        "input_a": {
+            "op": "MathAOp",
             "outputs": {
-                "out": "n1"
+                "Result": "n1"
             }
         },
-        "const20": {
-            "op": "ConstOp",
-            "params": {
-                "in": 20
-            },
+        "input_b": {
+            "op": "MathBOp",
             "outputs": {
-                "out": "n2"
+                "Result": "n2"
             }
         },
         "add": {
